@@ -20,7 +20,7 @@
     "framer-motion": "^12",
     "geist": "^1",
     "lucide-react": "^0.488",
-    "next": "16.1.6",
+    "next": "16.4.5",
     "next-mdx-remote": "^6.0.0",
     "radix-ui": "^1.4.3",
     "react": "19.2.3",

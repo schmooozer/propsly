@@ -16,9 +16,9 @@
     "db:push": "drizzle-kit push"
   },
   "dependencies": {
-    "drizzle-orm": "^0.38",
+    "drizzle-orm": "^0.45",
     "postgres": "^3.4",
-    "zod": "^3.24"
+    "zod": "^4.6"
   },
   "devDependencies": {
     "drizzle-kit": "^0.30",
